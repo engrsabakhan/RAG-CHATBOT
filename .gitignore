@@ -39,3 +39,8 @@ frontend/dist/
 # Other files you might not want to track
 *.bak
 *.swp
+# Ignore backend data
+backend/data/uploads/
+backend/data/faiss_index/
+backend/wheels/
+
