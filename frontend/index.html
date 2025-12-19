@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>RAG Chatbot — Advanced Frontend</title>
+  <meta name="description" content="Advanced frontend for RAG Chatbot with PDF upload and Q&A.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app" role="application" aria-label="RAG Chatbot">
+    <header>
+      <h1>RAG Chatbot</h1>
+      <div class="header-actions">
+        <div class="pill" id="modePill">Mode: <strong id="modeText">Mock</strong></div>
+        <button class="secondary" id="settingsBtn" title="Settings">Settings</button>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar" aria-label="Conversations">
+        <div class="sidebar-header">
+          <strong>Conversations</strong>
+          <div class="sidebar-actions">
+            <button class="secondary" id="newConv">New</button>
+            <button class="secondary" id="clearAll">Clear</button>
+          </div>
+        </div>
+        <div class="conversations" id="conversations"></div>
+      </aside>
+
+      <main class="main" aria-live="polite">
+        <div class="messages" id="messages" tabindex="0"></div>
+
+        <div class="sources" id="sourcesPanel" hidden></div>
+
+        <div class="composer" role="form" aria-label="Message composer">
+          <textarea id="input" placeholder="Ask anything about your documents. Ctrl+Enter to send."></textarea>
+          <div class="controls">
+            <input type="file" id="fileUpload" accept=".pdf" />
+            <button id="sendBtn">Send</button>
+            <button class="secondary" id="mockToggle">Use Real API</button>
+          </div>
+        </div>
+
+        <footer>
+          <div class="small">Press <kbd>Ctrl+Enter</kbd> to send messages.</div>
+          <div class="footer-actions">
+            <button class="secondary" id="downloadBtn">Download convo</button>
+            <button class="secondary" id="loadSample">Load sample</button>
+          </div>
+        </footer>
+      </main>
+    </div>
+
+    <dialog id="settings" class="settings-modal">
+      <h3>Settings</h3>
+      <label class="small">API URL (POST /ask)</label>
+      <input id="apiUrl" type="url" placeholder="http://localhost:8000/ask" class="settings-input" />
+      <div class="settings-row">
+        <label class="small">Max context chunks</label>
+        <input id="maxChunks" type="number" min="1" max="20" value="5" class="settings-small-input" />
+      </div>
+      <div class="settings-actions">
+        <button class="secondary" id="cancelSettings">Cancel</button>
+        <button id="saveSettings">Save</button>
+      </div>
+    </dialog>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

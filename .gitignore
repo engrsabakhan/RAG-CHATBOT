@@ -1,0 +1,41 @@
+# Python virtual environment
+AI doc search/rag-chatbot/.venv/
+backend/.venv/
+venv/
+.env
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VSCode settings
+.vscode/
+
+# macOS system files
+.DS_Store
+
+# Logs
+*.log
+
+# Node / frontend stuff
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+
+# Database files
+*.sqlite3
+*.db
+
+# Other files you might not want to track
+*.bak
+*.swp

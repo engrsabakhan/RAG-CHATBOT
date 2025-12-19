@@ -1,0 +1,25 @@
+# FastAPI
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+pydantic==2.5.0
+python-dotenv==1.0.0
+
+# PDF
+PyPDF2==3.0.1
+
+# ML / AI (CPU ONLY – SAFE)
+sentence-transformers==2.2.2
+transformers==4.36.2
+torch==2.1.0+cpu
+torchvision==0.16.0+cpu
+torchaudio==2.1.0+cpu
+
+# Vector DB (Linux Docker)
+faiss-cpu==1.7.4
+
+# Utils
+numpy==1.24.3
+requests==2.31.0
+tqdm==4.66.1
+typing-extensions==4.8.0
