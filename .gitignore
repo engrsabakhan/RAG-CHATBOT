@@ -1,1 +1,20 @@
-backend/wheels/
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Large / generated data
+backend/wheels/*.whl      # Wheel files can be tracked by Git LFS
+backend/data/uploads/
+backend/data/faiss_index/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# Logs and temp
+*.log
+*.tmp
