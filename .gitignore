@@ -1,13 +1,1 @@
-# Python
-.venv/
-__pycache__/
-*.pyc
-
-# Large / generated data
 backend/wheels/
-backend/data/uploads/
-backend/data/faiss_index/
-
-# OS
-.DS_Store
-Thumbs.db
