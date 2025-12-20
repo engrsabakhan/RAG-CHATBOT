@@ -1,15 +1,11 @@
 # 📄 RAG-Based Document Search System
 
 <!-- Front Image Placeholder -->
-
-<p align="center">
   <img width="955" height="443" alt="image" src="https://github.com/user-attachments/assets/ef2ee48a-85d0-48ec-90ed-8872362c7c49" />
 
-</p>
 
-<p align="center">
+
   <b>A production-ready Retrieval-Augmented Generation (RAG) system using FastAPI, FAISS, and Transformer-based embeddings.</b>
-</p>
 
 ---
 
@@ -192,4 +188,5 @@ docker run -p 8000:8000 rag-backend
 <p align="center">
   <b>Developed for research and production-ready RAG applications</b>
 </p>
+
 
