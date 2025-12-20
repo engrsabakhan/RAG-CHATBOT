@@ -185,8 +185,6 @@ docker run -p 8000:8000 rag-backend
 
 ---
 
-<p align="center">
-  <b>Developed for research and production-ready RAG applications</b>
-</p>
+
 
 
