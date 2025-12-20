@@ -3,7 +3,8 @@
 <!-- Front Image Placeholder -->
 
 <p align="center">
-  <img src="./frontend/assets/preview.png" alt="Project Preview" width="800" />
+  <img width="955" height="443" alt="image" src="https://github.com/user-attachments/assets/ef2ee48a-85d0-48ec-90ed-8872362c7c49" />
+
 </p>
 
 <p align="center">
@@ -191,3 +192,4 @@ docker run -p 8000:8000 rag-backend
 <p align="center">
   <b>Developed for research and production-ready RAG applications</b>
 </p>
+
